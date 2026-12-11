@@ -321,14 +321,17 @@
       .catch(function () {});
   }
 
-  // Track current localized folder if visiting /<lang>/...
+  // Track current localized folder if visiting /<lang>/... or reset to 'en' on English pages
   var htmlLang = (ROOT.getAttribute("lang") || "en").toLowerCase();
-  if (htmlLang !== "en" && htmlLang.length <= 4) {
-    try { localStorage.setItem("mgo_lang", htmlLang); } catch (e) {}
+  var urlParams = new URLSearchParams(window.location.search);
+  var hlParam = (urlParams.get("hl") || "").toLowerCase();
+  if (hlParam) {
+    try { localStorage.setItem("mgo_lang", hlParam); } catch (e) {}
+  } else if (!document.getElementById("dynamic-player-root") && !document.body.getAttribute("data-game-slug")) {
+    try { localStorage.setItem("mgo_lang", htmlLang.length <= 4 ? htmlLang : "en"); } catch (e) {}
   }
 
-  var urlParams = new URLSearchParams(window.location.search);
-  var activeHl = (urlParams.get("hl") || "").toLowerCase();
+  var activeHl = hlParam;
   if (!activeHl) {
     try { activeHl = localStorage.getItem("mgo_lang") || ""; } catch (e) {}
   }
