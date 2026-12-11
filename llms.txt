@@ -1,0 +1,7 @@
+# ManyGamesOnline
+> Free instant HTML5 arcade portal hosting 31,563 playable browser games across 25 categories in 72 languages.
+
+- Homepage: https://manygamesonline.maharashtraboardsolutions.net/
+- Popular Games: https://manygamesonline.maharashtraboardsolutions.net/popular-games/
+- Best Browser Games Guide: https://manygamesonline.maharashtraboardsolutions.net/best-browser-games/
+- Dynamic Catalog Player: https://manygamesonline.maharashtraboardsolutions.net/play/
