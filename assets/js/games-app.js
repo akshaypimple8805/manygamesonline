@@ -448,7 +448,7 @@
   if (contactForm && contactStatus) {
     contactForm.addEventListener("submit", function (e) {
       e.preventDefault();
-      contactStatus.textContent = "Thank you! Your message has been queued. For direct support or game removal requests, email marathijosh143@gmail.com (24-48h Worldwide response).";
+      contactStatus.textContent = "Thank you! Your message has been queued. For direct support or game removal requests, email kpimple234+games@gmail.com (24-48h Worldwide response).";
       contactStatus.toggleAttribute("hidden", false);
       contactForm.reset();
     });
